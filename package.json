@@ -1,0 +1,14 @@
+{
+  "name": "mini-ecommerce-api",
+  "version": "1.0.0",
+  "description": "Mini E-Commerce REST API with Express.js and MySQL",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mysql2": "^3.27.0"
+  }
+}
